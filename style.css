@@ -20,6 +20,11 @@ html {
   border-radius: 0.4rem;
 }
 
-.s{
-    height: 1000px;
+.about{
+  background-color: rgb(177, 172, 172);
+  height: 500px;
+}
+
+.services{
+  height: 500px;
 }
